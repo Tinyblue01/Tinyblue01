@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Tinyblue01 👋
 
-<!--
-**Tinyblue01/Tinyblue01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a frontend developer intern currently expanding into full-stack development.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Working with JavaScript / TypeScript and modern frontend frameworks
+- 🌱 Learning Java, Spring Boot, MySQL and backend engineering
+- 🔨 Building practical full-stack projects
+- 🎯 Interested in full-stack and AI-powered application development
+- 📫 Contact: avisnorton02@gmail.com
+
+## Tech Stack
+
+**Frontend:** JavaScript, TypeScript, Vue/React, HTML, CSS  
+**Backend:** Java, Spring Boot, MyBatis, REST API  
+**Database:** MySQL  
+**Tools:** Git, GitHub, Postman, Docker
+
+## Beyond Code
+
+- 📷 Interested in street and film photography
+- 🎮 Enjoy story-driven games and Nintendo games
+- 🌏 Learning English and Japanese
+- 🎬 Interested in anime, science fiction and visual culture
